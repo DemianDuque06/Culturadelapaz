@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Blog Universitario: Educación para la Paz — proyectos, reflexiones y herramientas para promover la convivencia pacífica en el entorno universitario." />
+  <title>Blog Universitario — Educación para la Paz</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Blog Universitario — Educación para la Paz" />
+  <meta property="og:description" content="Ideas, proyectos e iniciativas para promover una cultura de paz en la universidad." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#f7fbf6;
+      --card:#ffffff;
+      --accent:#2d7a4b;
+      --muted:#6b6b6b;
+      --maxw:900px;
+      --radius:12px;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, var(--bg), #eef7ef);
+      color:#14301a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .container{
+      max-width:var(--maxw);
+      margin:36px auto;
+      padding:20px;
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      background:var(--card);
+      padding:20px;
+      border-radius:var(--radius);
+      box-shadow:0 6px 20px rgba(18,40,20,0.06);
+    }
+    .logo{
+      width:72px;
+      height:72px;
+      border-radius:12px;
+      background:linear-gradient(135deg,#daf5de,#bfe8c9);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:var(--accent);
+      font-size:28px;
+      flex-shrink:0;
+    }
+    header h1{margin:0;font-size:20px}
+    header p{margin:0;color:var(--muted);font-size:14px}
+
+    main{
+      margin-top:18px;
+      display:grid;
+      gap:18px;
+    }
+    .card{
+      background:var(--card);
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(20,40,20,0.04);
+    }
+    h2{margin:0 0 10px 0;color:var(--accent)}
+    ul{margin:8px 0 0 18px}
+    .objectives li, .competences li{margin:8px 0}
+    .two-col{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:16px;
+    }
+    @media(min-width:800px){
+      .two-col{grid-template-columns: 1fr 320px;}
+    }
+    .cta{
+      display:flex;
+      gap:10px;
+      margin-top:14px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      background:var(--accent);
+      color:#fff;
+    }
+    .btn.secondary{
+      background:transparent;
+      border:1px solid rgba(20,40,20,0.08);
+      color:var(--accent);
+    }
+    footer{
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+      margin-top:18px;
+    }
+    .meta{
+      font-size:13px;
+      color:var(--muted);
+      margin-top:10px;
+    }
+    blockquote{
+      margin:10px 0;
+      padding:12px 16px;
+      border-left:4px solid #d6ead8;
+      background:#fbfffc;
+      color:#234b2b;
+      border-radius:8px;
+    }
+    .participation form{display:flex;flex-direction:column;gap:8px}
+    .participation input[type="text"], .participation textarea{
+      padding:10px;border-radius:8px;border:1px solid #e6eee6;background:#fcfffb;
+      font-size:14px;
+    }
+    .participation textarea{min-height:120px;resize:vertical}
+    .note{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header aria-label="Encabezado del blog">
+      <div class="logo" aria-hidden="true">🌿</div>
+      <div>
+        <h1>Blog Universitario: <strong>Educación para la Paz</strong></h1>
+        <p>Un espacio de la comunidad universitaria para dialogar, proponer y transformar.</p>
+      </div>
+    </header>
+
+    <main>
+      <article class="card" id="bienvenido" aria-labelledby="bienvenido-title">
+        <h2 id="bienvenido-title">🕊️ Bienvenido</h2>
+        <p>Bienvenidos al espacio virtual donde la comunidad universitaria comparte ideas, proyectos e iniciativas que promueven la educación para la paz. Este blog busca inspirar acciones que transformen los conflictos en oportunidades de diálogo, comprensión y respeto.</p>
+      </article>
+
+      <section class="card objectives" id="objetivos" aria-labelledby="obj-title">
+        <h2 id="obj-title">🎯 Objetivos del Blog</h2>
+        <ul>
+          <li>Promover una cultura de paz dentro de la comunidad universitaria.</li>
+          <li>Fomentar la reflexión crítica sobre la importancia del respeto, la empatía y la justicia social.</li>
+          <li>Impulsar proyectos colaborativos que favorezcan la convivencia pacífica y el bienestar común.</li>
+          <li>Difundir actividades, talleres y experiencias que fortalezcan la educación emocional y la resolución no violenta de conflictos.</li>
+        </ul>
+      </section>
+
+      <div class="two-col">
+        <section class="card competences" id="competencias" aria-labelledby="comp-title">
+          <h2 id="comp-title">💪 Competencias a Desarrollar</h2>
+          <ul>
+            <li><strong>Empatía y comunicación asertiva:</strong> comprender las emociones propias y ajenas, y expresarse sin violencia.</li>
+            <li><strong>Pensamiento crítico:</strong> analizar conflictos y proponer soluciones justas y pacíficas.</li>
+            <li><strong>Trabajo colaborativo:</strong> construir acuerdos y metas comunes mediante el diálogo.</li>
+            <li><strong>Responsabilidad social:</strong> actuar con compromiso y solidaridad dentro y fuera del entorno universitario.</li>
+          </ul>
+        </section>
+
+        <aside class="card" aria-labelledby="universidad-title">
+          <h2 id="universidad-title">🏫 ¿Qué hacen las universidades?</h2>
+          <p class="meta">Prácticas y espacios comunes para fomentar la cultura de paz:</p>
+          <ul>
+            <li>Talleres y programas sobre mediación y resolución pacífica de conflictos.</li>
+            <li>Asignaturas transversales de educación para la paz y derechos humanos.</li>
+            <li>Campañas de respeto, inclusión y diversidad.</li>
+            <li>Programas de voluntariado social y ambiental.</li>
+            <li>Espacios de diálogo intercultural y de género.</li>
+            <li>Apoyo psicológico y orientación emocional para estudiantes.</li>
+          </ul>
+        </aside>
+      </div>
+
+      <section class="card" id="practica" aria-labelledby="practica-title">
+        <h2 id="practica-title">🌼 Mi práctica personal de la Educación para la Paz</h2>
+        <p>Yo practicaría la educación para la paz escuchando activamente a los demás, evitando responder con enojo o juicio. Buscaría resolver conflictos mediante el diálogo y el entendimiento mutuo.</p>
+        <p>Además, fomentaría el respeto a las diferencias y la empatía dentro de los grupos de estudio o equipos de trabajo, creando un ambiente donde todos se sientan valorados y seguros.</p>
+        <blockquote>Pequeñas acciones —evitar chismes, ofrecer ayuda, usar un lenguaje amable y reconocer los logros de otros— son formas cotidianas de construir paz.</blockquote>
+      </section>
+
+      <section class="card participation" id="participacion" aria-labelledby="part-title">
+        <h2 id="part-title">💬 Espacio de Participación</h2>
+        <p>Invitamos a toda la comunidad universitaria a compartir sus experiencias, propuestas o reflexiones.</p>
+        <ul>
+          <li>¿Cómo practicas tú la educación para la paz?</li>
+          <li>¿Qué proyectos podrían promover la convivencia en tu universidad?</li>
+          <li>¿Qué valores consideras esenciales para una cultura de paz?</li>
+        </ul>
+
+        <p class="note">Envía tus aportaciones al correo del blog o deja tus comentarios.</p>
+
+        <!-- NOTE: Replace the email address with the real one before publishing -->
+        <div class="cta" role="group" aria-label="Acciones">
+          <a class="btn" href="mailto:blogpaz@universidad.edu?subject=Aporte%20al%20Blog%20Educaci%C3%B3n%20para%20la%20Paz">Enviar aporte por correo</a>
+          <a class="btn secondary" href="#competencias">Leer competencias</a>
+        </div>
+
+        <!-- Simple contact form (works if you hook it to a backend or form service) -->
+        <form action="#" method="post" aria-label="Formulario de participación" style="margin-top:12px;">
+          <label for="name" class="note">Nombre</label>
+          <input id="name" name="name" type="text" placeholder="Tu nombre (opcional)" />
+          <label for="message" class="note">Tu aporte</label>
+          <textarea id="message" name="message" placeholder="Comparte tu experiencia, idea o proyecto..."></textarea>
+          <div style="display:flex;gap:8px;margin-top:8px;">
+            <button type="submit" class="btn">Enviar</button>
+            <button type="reset" class="btn secondary">Borrar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" id="conclusion" aria-labelledby="conc-title">
+        <h2 id="conc-title">🌎 Conclusión</h2>
+        <p>La educación para la paz no se limita a un tema académico, sino que es una forma de vida. Cada estudiante, docente y trabajador universitario puede ser un agente de cambio. Promover la paz significa sembrar empatía, respeto y justicia en cada acción diaria.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Blog Universitario — Educación para la Paz</p>
+      <p class="meta">Diseño ligero — ideal para integrarse en plataformas como WordPress, Notion o GitHub Pages.</p>
+    </footer>
+  </div>
+
+  <script>
+    // small script for year and accessible focus outline
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.body.addEventListener('keydown', function(e){
+      if(e.key === "Tab") document.documentElement.style.scrollBehavior = "smooth";
+    });
+  </script>
+</body>
+</html>
